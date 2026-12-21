@@ -1,20 +1,42 @@
 # Sayan Chowdhury
 
-Founder of [Kalaris Labs](https://kalarislabs.com). Based in India.
+<p>
+  <a href="https://kalarislabs.com"><img src="https://img.shields.io/badge/Kalaris%20Labs-kalarislabs.com-111827?style=flat-square&logo=safari&logoColor=white" alt="Kalaris Labs" /></a>
+  <a href="https://kalarislabs.com/team/sayan-chowdhury"><img src="https://img.shields.io/badge/Profile-Founder-111827?style=flat-square&logo=read.cv&logoColor=white" alt="Founder Profile" /></a>
+  <a href="https://github.com/KalarisLabs"><img src="https://img.shields.io/badge/Org-KalarisLabs-111827?style=flat-square&logo=github&logoColor=white" alt="KalarisLabs GitHub" /></a>
+  <a href="https://orcid.org/0009-0004-8421-0087"><img src="https://img.shields.io/badge/ORCID-0009--0004--8421--0087-111827?style=flat-square&logo=orcid&logoColor=A6CE39" alt="ORCID" /></a>
+  <a href="https://scholar.google.com/citations?user=LqCGDSQAAAAJ"><img src="https://img.shields.io/badge/Google%20Scholar-Citations-111827?style=flat-square&logo=googlescholar&logoColor=4285F4" alt="Google Scholar" /></a>
+  <a href="https://github.com/saynchowdhury"><img src="https://img.shields.io/github/followers/saynchowdhury?style=flat-square&label=Followers&color=111827&logo=github&logoColor=white" alt="GitHub Followers" /></a>
+  <a href="https://github.com/KalarisLabs?tab=repositories"><img src="https://img.shields.io/github/stars/KalarisLabs?style=flat-square&label=KalarisLabs%20Stars&color=111827&logo=github&logoColor=white" alt="KalarisLabs Stars" /></a>
+</p>
+<p>
+  <a href="https://huggingface.co/sayanchowdhuryai"><img src="https://img.shields.io/badge/Hugging%20Face-sayanchowdhuryai-111827?style=flat-square&logo=huggingface&logoColor=FFD21E" alt="Hugging Face Personal" /></a>
+  <a href="https://huggingface.co/Kalarislabs"><img src="https://img.shields.io/badge/HF%20Org-Kalarislabs-111827?style=flat-square&logo=huggingface&logoColor=FFD21E" alt="Hugging Face Org" /></a>
+  <a href="https://x.com/sayanchowdhuryai"><img src="https://img.shields.io/badge/X-@sayanchowdhuryai-111827?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://www.linkedin.com/in/sayanchowdhuryai"><img src="https://img.shields.io/badge/LinkedIn-sayanchowdhuryai-111827?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzBBNjZDMiI%2BPHBhdGggZD0iTTIwLjQ1IDIwLjQ1aC0zLjU2di01LjU3YzAtMS4zMy0uMDMtMy4wNC0xLjg1LTMuMDQtMS44NSAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM0VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjh6TTUuMzQgNy40M2EyLjA2IDIuMDYgMCAxIDEgMC00LjEzIDIuMDYgMi4wNiAwIDAgMSAwIDQuMTN6TTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDV6TTIyLjIyIDBIMS43N0MuNzkgMCAwIC43NyAwIDEuNzN2MjAuNTRDMCAyMy4yMy43OSAyNCAxLjc3IDI0aDIwLjQ1Yy45OCAwIDEuNzgtLjc3IDEuNzgtMS43M1YxLjczQzI0IC43NyAyMy4yIDAgMjIuMjIgMHoiLz48L3N2Zz4%3D" alt="LinkedIn" /></a>
+  <a href="https://substack.com/@sayanmallickchowdhury"><img src="https://img.shields.io/badge/Substack-Writing-111827?style=flat-square&logo=substack&logoColor=FF6719" alt="Substack" /></a>
+  <a href="https://medium.com/@sayanshytech.20"><img src="https://img.shields.io/badge/Medium-Articles-111827?style=flat-square&logo=medium&logoColor=white" alt="Medium" /></a>
+  <a href="https://www.instagram.com/sayanchowdhuryai"><img src="https://img.shields.io/badge/Instagram-@sayanchowdhuryai-111827?style=flat-square&logo=instagram&logoColor=E4405F" alt="Instagram" /></a>
+</p>
+<p>
+  <a href="mailto:sayan@kalarislabs.com"><img src="https://img.shields.io/badge/Email-sayan%40kalarislabs.com-111827?style=flat-square&logo=maildotru&logoColor=white" alt="Work Email" /></a>
+  <a href="mailto:sayanshytech.20@gmail.com"><img src="https://img.shields.io/badge/Personal-sayanshytech.20%40gmail.com-111827?style=flat-square&logo=gmail&logoColor=white" alt="Personal Email" /></a>
+</p>
 
-I build open-source AI tools, agent systems, evaluation setups, and research infrastructure. Most of my active code and preprints live under [`@KalarisLabs`](https://github.com/KalarisLabs).
+I work as a paradigmist and entrepreneur, and founded [Kalaris Labs](https://kalarislabs.com) in India to build open infrastructure for autonomous AI systems. Most of the field treats reliability as something you bolt on after scaling models or wrapping APIs. My work starts from the opposite premise: if the underlying rules for verification, memory, and coordination are wrong, more compute just scales the failure mode faster.
 
-## skills ( nah ) expertise
+That question runs straight through my early papers. *Inventing the Variable* examined why passive correlation mining stalls below Level-3 causal discovery without active intervention, and *VeriClust* looked at formal cross-checking for verifiable multi-agent reasoning. *The Orchestration Trilemma*, *PrincipalBench v2*, and *TailHorizon* mapped the hard constraints of coordinating agents under context limits, trust boundaries, solvency, and heavy-tailed horizons. Those pieces converged in *The Harness Is the Lab*, *Agent Kalki*, *Viveka*, and `viveka-lab`, where statistical e-value gating, leave-one-hunk-out causal diff pruning, and fail-closed verification sit inside the search loop rather than in a post-hoc check.
 
-- **Languages:** Rust 
-- **ML & Evaluation:** PyTorch (CUDA & Apple Silicon MPS), model post-training and calibration, statistical evaluation, reproducible benchmarking
+I prefer testing ideas in running code over leaving them in prose. Alongside the preprints, I build open-source systems and open weights under [`@KalarisLabs`](https://github.com/KalarisLabs), including deterministic security scanning for agent skill files (`Skill-Doctor`), open scientific skill libraries (`research-agent-skills`), 1-bit on-policy distillation (`Banyan`), calibrated System-1 decision models (`Bujji`), and edge inference work (`Anudhi`).
+
+## Skills & Stack
+
+- **Languages:** Rust, Python, TypeScript, JavaScript
+- **ML & Evaluation:** PyTorch (CUDA & Apple Silicon MPS), model post-training and calibration, anytime-valid statistical testing, reproducible benchmarking
 - **Agent Systems:** Multi-agent orchestration, MCP integrations, coding-agent tooling, open skill registries
-- **Systems & Security:** Native CLI tooling, static analysis for agent files, sandboxed execution, cryptographic audit logs
+- **Systems & Security:** Native Rust CLI kernels, static analysis for agent files, sandboxed execution, SHA-256 audit ledgers
 - **Web & Docs:** Next.js, React, MDX documentation sites, developer tooling
 
-## Links
+---
 
-- **Lab:** [kalarislabs.com/team/sayan-chowdhury](https://kalarislabs.com/team/sayan-chowdhury) · [github.com/KalarisLabs](https://github.com/KalarisLabs)
-- **Research:** [ORCID](https://orcid.org/0009-0004-8421-0087) · [Google Scholar](https://scholar.google.com/citations?user=LqCGDSQAAAAJ) · [Hugging Face](https://huggingface.co/sayanchowdhuryai)
-- **Writing & Social:** [X](https://x.com/sayanchowdhuryai) · [LinkedIn](https://www.linkedin.com/in/sayanchowdhuryai) · [Substack](https://substack.com/@sayanmallickchowdhury) · [Medium](https://medium.com/@sayanshytech.20)
-- **Contact:** [sayanshytech.20@gmail.com](mailto:sayanshytech.20@gmail.com)
+<sub>Focus: autonomous science, agentic AI infrastructure, admission-controlled kernels, anytime-valid inference, causal diff pruning, multi-agent coordination, AI evaluations, Rust & Python ML systems.</sub>
