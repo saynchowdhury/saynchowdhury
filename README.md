@@ -4,9 +4,9 @@ Founder of [Kalaris Labs](https://kalarislabs.com). Based in India.
 
 I build open-source AI tools, agent systems, evaluation setups, and research infrastructure. Most of my active code and preprints live under [`@KalarisLabs`](https://github.com/KalarisLabs).
 
-## Skills & Stack
+## skills ( nah ) expertise
 
-- **Languages:** Rust, Python, TypeScript, JavaScript
+- **Languages:** Rust 
 - **ML & Evaluation:** PyTorch (CUDA & Apple Silicon MPS), model post-training and calibration, statistical evaluation, reproducible benchmarking
 - **Agent Systems:** Multi-agent orchestration, MCP integrations, coding-agent tooling, open skill registries
 - **Systems & Security:** Native CLI tooling, static analysis for agent files, sandboxed execution, cryptographic audit logs
