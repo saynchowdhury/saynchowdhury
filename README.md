@@ -1,25 +1,23 @@
-<p>
+<p align="center">
   <a href="https://kalarislabs.com">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://kalarislabs.com/brand/kalaris-wordmark-white.png" />
       <source media="(prefers-color-scheme: light)" srcset="https://kalarislabs.com/brand/kalaris-wordmark-black.png" />
-      <img alt="Kalaris Labs" src="https://kalarislabs.com/brand/kalaris-wordmark-black.png" width="200" />
+      <img alt="Kalaris Labs" src="https://kalarislabs.com/brand/kalaris-wordmark-black.png" width="240" />
     </picture>
   </a>
 </p>
 
-# Sayan Chowdhury
+<h1 align="center">Sayan Chowdhury</h1>
 
-<p>
+<p align="center">
   <a href="https://kalarislabs.com"><img src="https://img.shields.io/badge/Kalaris%20Labs-kalarislabs.com-111827?style=flat-square&logo=safari&logoColor=white" alt="Kalaris Labs" /></a>
   <a href="https://kalarislabs.com/team/sayan-chowdhury"><img src="https://img.shields.io/badge/Profile-Founder-111827?style=flat-square&logo=read.cv&logoColor=white" alt="Founder Profile" /></a>
   <a href="https://github.com/KalarisLabs"><img src="https://img.shields.io/badge/Org-KalarisLabs-111827?style=flat-square&logo=github&logoColor=white" alt="KalarisLabs GitHub" /></a>
   <a href="https://orcid.org/0009-0004-8421-0087"><img src="https://img.shields.io/badge/ORCID-0009--0004--8421--0087-111827?style=flat-square&logo=orcid&logoColor=A6CE39" alt="ORCID" /></a>
   <a href="https://scholar.google.com/citations?user=LqCGDSQAAAAJ"><img src="https://img.shields.io/badge/Google%20Scholar-Citations-111827?style=flat-square&logo=googlescholar&logoColor=4285F4" alt="Google Scholar" /></a>
-  <a href="https://github.com/saynchowdhury"><img src="https://img.shields.io/github/followers/saynchowdhury?style=flat-square&label=Followers&color=111827&logo=github&logoColor=white" alt="GitHub Followers" /></a>
-  <a href="https://github.com/KalarisLabs?tab=repositories"><img src="https://img.shields.io/github/stars/KalarisLabs?style=flat-square&label=KalarisLabs%20Stars&color=111827&logo=github&logoColor=white" alt="KalarisLabs Stars" /></a>
 </p>
-<p>
+<p align="center">
   <a href="https://huggingface.co/sayanchowdhuryai"><img src="https://img.shields.io/badge/Hugging%20Face-sayanchowdhuryai-111827?style=flat-square&logo=huggingface&logoColor=FFD21E" alt="Hugging Face Personal" /></a>
   <a href="https://huggingface.co/Kalarislabs"><img src="https://img.shields.io/badge/HF%20Org-Kalarislabs-111827?style=flat-square&logo=huggingface&logoColor=FFD21E" alt="Hugging Face Org" /></a>
   <a href="https://x.com/sayanchowdhuryai"><img src="https://img.shields.io/badge/X-@sayanchowdhuryai-111827?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
@@ -28,16 +26,20 @@
   <a href="https://medium.com/@sayanshytech.20"><img src="https://img.shields.io/badge/Medium-Articles-111827?style=flat-square&logo=medium&logoColor=white" alt="Medium" /></a>
   <a href="https://www.instagram.com/sayanchowdhuryai"><img src="https://img.shields.io/badge/Instagram-@sayanchowdhuryai-111827?style=flat-square&logo=instagram&logoColor=E4405F" alt="Instagram" /></a>
 </p>
-<p>
+<p align="center">
   <a href="mailto:sayan@kalarislabs.com"><img src="https://img.shields.io/badge/Email-sayan%40kalarislabs.com-111827?style=flat-square&logo=maildotru&logoColor=white" alt="Work Email" /></a>
   <a href="mailto:sayanshytech.20@gmail.com"><img src="https://img.shields.io/badge/Personal-sayanshytech.20%40gmail.com-111827?style=flat-square&logo=gmail&logoColor=white" alt="Personal Email" /></a>
 </p>
+
+<br />
 
 <p align="center">
   <a href="https://kalarislabs.com">
     <img src="https://kalarislabs.com/og/default.jpg?v=agentic-era" alt="Kalaris Labs: Infrastructure of the agentic era" width="760" />
   </a>
 </p>
+
+---
 
 I work as a paradigmist and entrepreneur, and founded [Kalaris Labs](https://kalarislabs.com) in India to build open infrastructure for autonomous AI systems. Most of the field treats reliability as something you bolt on after scaling models or wrapping APIs. My work starts from the opposite premise: if the underlying rules for verification, memory, and coordination are wrong, more compute just scales the failure mode faster.
 
@@ -60,25 +62,6 @@ I prefer testing ideas in running code over leaving them in prose. Alongside the
 - **Agent Systems:** Multi-agent orchestration, MCP integrations, coding-agent tooling, open skill registries
 - **Systems & Security:** Native Rust CLI kernels, static analysis for agent files, sandboxed execution, SHA-256 audit ledgers
 - **Web & Docs:** Next.js, React, MDX documentation sites, developer tooling
-
-## Live GitHub Proof
-
-<p align="center">
-  <a href="https://github.com/saynchowdhury"><img src="https://img.shields.io/github/followers/saynchowdhury?style=flat-square&label=%40saynchowdhury%20Followers&color=111827&logo=github&logoColor=white" alt="saynchowdhury followers" /></a>
-  <a href="https://github.com/KalarisLabs"><img src="https://img.shields.io/github/followers/KalarisLabs?style=flat-square&label=%40KalarisLabs%20Followers&color=111827&logo=github&logoColor=white" alt="KalarisLabs followers" /></a>
-  <a href="https://github.com/KalarisLabs?tab=repositories"><img src="https://img.shields.io/github/stars/KalarisLabs?style=flat-square&label=%40KalarisLabs%20Org%20Stars&color=111827&logo=github&logoColor=white" alt="KalarisLabs org stars" /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/KalarisLabs/research-agent-skills"><img src="https://img.shields.io/github/stars/KalarisLabs/research-agent-skills?style=flat-square&label=research-agent-skills&color=111827&logo=github&logoColor=white" alt="research-agent-skills stars" /></a>
-  <a href="https://github.com/KalarisLabs/research-agent-skills/forks"><img src="https://img.shields.io/github/forks/KalarisLabs/research-agent-skills?style=flat-square&label=Forks&color=111827&logo=github&logoColor=white" alt="research-agent-skills forks" /></a>
-  <a href="https://github.com/KalarisLabs/claude-systems-prompts"><img src="https://img.shields.io/github/stars/KalarisLabs/claude-systems-prompts?style=flat-square&label=claude-systems-prompts&color=111827&logo=github&logoColor=white" alt="claude-systems-prompts stars" /></a>
-  <a href="https://github.com/KalarisLabs/claude-systems-prompts/forks"><img src="https://img.shields.io/github/forks/KalarisLabs/claude-systems-prompts?style=flat-square&label=Forks&color=111827&logo=github&logoColor=white" alt="claude-systems-prompts forks" /></a>
-  <a href="https://github.com/KalarisLabs/Skill-Doctor"><img src="https://img.shields.io/github/stars/KalarisLabs/Skill-Doctor?style=flat-square&label=Skill-Doctor&color=111827&logo=github&logoColor=white" alt="Skill-Doctor stars" /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/saynchowdhury"><img src="https://github-readme-streak-stats.herokuapp.com/?user=saynchowdhury&theme=github-dark-blue&hide_border=true" height="160" alt="GitHub contribution streak for saynchowdhury" /></a>
-  <a href="https://github.com/saynchowdhury"><img src="https://github-readme-stats.vercel.app/api?username=saynchowdhury&show_icons=true&theme=github_dark&hide_border=true" height="160" alt="GitHub statistics for saynchowdhury" /></a>
-</p>
 
 ---
 
