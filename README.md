@@ -1,3 +1,13 @@
+<p>
+  <a href="https://kalarislabs.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://kalarislabs.com/brand/kalaris-wordmark-white.png" />
+      <source media="(prefers-color-scheme: light)" srcset="https://kalarislabs.com/brand/kalaris-wordmark-black.png" />
+      <img alt="Kalaris Labs" src="https://kalarislabs.com/brand/kalaris-wordmark-black.png" width="200" />
+    </picture>
+  </a>
+</p>
+
 # Sayan Chowdhury
 
 <p>
@@ -23,6 +33,12 @@
   <a href="mailto:sayanshytech.20@gmail.com"><img src="https://img.shields.io/badge/Personal-sayanshytech.20%40gmail.com-111827?style=flat-square&logo=gmail&logoColor=white" alt="Personal Email" /></a>
 </p>
 
+<p align="center">
+  <a href="https://kalarislabs.com">
+    <img src="https://kalarislabs.com/og/default.jpg?v=agentic-era" alt="Kalaris Labs: Infrastructure of the agentic era" width="760" />
+  </a>
+</p>
+
 I work as a paradigmist and entrepreneur, and founded [Kalaris Labs](https://kalarislabs.com) in India to build open infrastructure for autonomous AI systems. Most of the field treats reliability as something you bolt on after scaling models or wrapping APIs. My work starts from the opposite premise: if the underlying rules for verification, memory, and coordination are wrong, more compute just scales the failure mode faster.
 
 That question runs straight through my early papers. *Inventing the Variable* examined why passive correlation mining stalls below Level-3 causal discovery without active intervention, and *VeriClust* looked at formal cross-checking for verifiable multi-agent reasoning. *The Orchestration Trilemma*, *PrincipalBench v2*, and *TailHorizon* mapped the hard constraints of coordinating agents under context limits, trust boundaries, solvency, and heavy-tailed horizons. Those pieces converged in *The Harness Is the Lab*, *Agent Kalki*, *Viveka*, and `viveka-lab`, where statistical e-value gating, leave-one-hunk-out causal diff pruning, and fail-closed verification sit inside the search loop rather than in a post-hoc check.
@@ -44,6 +60,25 @@ I prefer testing ideas in running code over leaving them in prose. Alongside the
 - **Agent Systems:** Multi-agent orchestration, MCP integrations, coding-agent tooling, open skill registries
 - **Systems & Security:** Native Rust CLI kernels, static analysis for agent files, sandboxed execution, SHA-256 audit ledgers
 - **Web & Docs:** Next.js, React, MDX documentation sites, developer tooling
+
+## Live GitHub Proof
+
+<p align="center">
+  <a href="https://github.com/saynchowdhury"><img src="https://img.shields.io/github/followers/saynchowdhury?style=flat-square&label=%40saynchowdhury%20Followers&color=111827&logo=github&logoColor=white" alt="saynchowdhury followers" /></a>
+  <a href="https://github.com/KalarisLabs"><img src="https://img.shields.io/github/followers/KalarisLabs?style=flat-square&label=%40KalarisLabs%20Followers&color=111827&logo=github&logoColor=white" alt="KalarisLabs followers" /></a>
+  <a href="https://github.com/KalarisLabs?tab=repositories"><img src="https://img.shields.io/github/stars/KalarisLabs?style=flat-square&label=%40KalarisLabs%20Org%20Stars&color=111827&logo=github&logoColor=white" alt="KalarisLabs org stars" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/KalarisLabs/research-agent-skills"><img src="https://img.shields.io/github/stars/KalarisLabs/research-agent-skills?style=flat-square&label=research-agent-skills&color=111827&logo=github&logoColor=white" alt="research-agent-skills stars" /></a>
+  <a href="https://github.com/KalarisLabs/research-agent-skills/forks"><img src="https://img.shields.io/github/forks/KalarisLabs/research-agent-skills?style=flat-square&label=Forks&color=111827&logo=github&logoColor=white" alt="research-agent-skills forks" /></a>
+  <a href="https://github.com/KalarisLabs/claude-systems-prompts"><img src="https://img.shields.io/github/stars/KalarisLabs/claude-systems-prompts?style=flat-square&label=claude-systems-prompts&color=111827&logo=github&logoColor=white" alt="claude-systems-prompts stars" /></a>
+  <a href="https://github.com/KalarisLabs/claude-systems-prompts/forks"><img src="https://img.shields.io/github/forks/KalarisLabs/claude-systems-prompts?style=flat-square&label=Forks&color=111827&logo=github&logoColor=white" alt="claude-systems-prompts forks" /></a>
+  <a href="https://github.com/KalarisLabs/Skill-Doctor"><img src="https://img.shields.io/github/stars/KalarisLabs/Skill-Doctor?style=flat-square&label=Skill-Doctor&color=111827&logo=github&logoColor=white" alt="Skill-Doctor stars" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/saynchowdhury"><img src="https://github-readme-streak-stats.herokuapp.com/?user=saynchowdhury&theme=github-dark-blue&hide_border=true" height="160" alt="GitHub contribution streak for saynchowdhury" /></a>
+  <a href="https://github.com/saynchowdhury"><img src="https://github-readme-stats.vercel.app/api?username=saynchowdhury&show_icons=true&theme=github_dark&hide_border=true" height="160" alt="GitHub statistics for saynchowdhury" /></a>
+</p>
 
 ---
 
